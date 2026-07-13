@@ -1,0 +1,13 @@
+node_modules
+dist
+.vite
+.DS_Store
+.env
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+/.vs/hatzalah-dashboard_2/CopilotIndices/17.14.1593.33849
+/.vs/hatzalah-dashboard_2/FileContentIndex
+*.wsuo
+*.json
+/.vs

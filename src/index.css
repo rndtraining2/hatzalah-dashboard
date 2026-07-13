@@ -1,0 +1,27 @@
+:root {
+  color-scheme: light;
+  font-family: 'Inter', 'Roboto', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background: #eef2f8;
+  color: #10233a;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
